@@ -1,7 +1,6 @@
 [project]
 name = "gdca-ppo-rlhf"
 version = "0.1.0"
-description = "Minimal Gated Detached Critic Adapter PPO implementation for RLHF experiments."
 readme = "README.md"
 requires-python = ">=3.10"
 dependencies = [
